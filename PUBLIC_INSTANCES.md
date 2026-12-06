@@ -11,9 +11,11 @@ A machine readable version of this list lives in [instances.json](./instances.js
 
 [https://mirnir.com](https://mirnir.com)
 
-[https://search.drescher.network](https://search.drescher.network)
-
 [https://degoog.utilibre.org](https://degoog.utilibre.org) (Mwmbl, Open Library and Hacker News)
+
+[https://degoo.gl](https://degoo.gl)
+
+[https://degoog.gl](https://degoog.gl)
 
 ## Custom appearance
 
@@ -22,3 +24,7 @@ A machine readable version of this list lives in [instances.json](./instances.js
 [https://degoog.ogservers.org](https://degoog.ogservers.org) (Custom)
 
 [https://search.coffeelover.uk](https://search.coffeelover.uk) (kaosearch)
+
+[https://search2.drinker.beer](https://search2.drinker.beer) (Catppuccin)
+
+[https://search.puffes.xyz](https://search.puffes.xyz) (Gruvbox)
