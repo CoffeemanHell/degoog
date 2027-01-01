@@ -18,7 +18,7 @@
       "feeling-lucky": "Kendimi Şanslı Hissediyorum",
       "feeling-curious": "Kendimi Meraklı Hissediyorum",
       "feeling-adventurous": "Kendimi Maceracı Hissediyorum",
-      "feeling-playful": "Kendimi Oyuncu Hissediyorum",
+      "feeling-playful": "Kendimi Muzip Hissediyorum",
       "feeling-stellar": "Kendimi Yıldız Gibi Hissediyorum",
       "feeling-trendy": "Kendimi Modaya Uygun Hissediyorum"
     }
@@ -99,11 +99,11 @@
       "people-also-search": "Bunlar da arandı",
       "info": "Bilgi",
       "results": "{count} sonuç",
-      "from-index": "dizininizden {count}",
+      "from-index": "dizininizden {count} sonuç",
       "retry": "yeniden dene",
       "retrying": "yeniden deneniyor...",
-      "emitting": "gönderiliyor {count}/{total}",
-      "emitting-open": "gönderiliyor {count}",
+      "emitting": "sonuç geliyor: {count}/{total}",
+      "emitting-open": "sonuç geliyor: {count}",
       "page-failed": "sayfa {page} başarısız",
       "failure-reasons": {
         "blocked": "Motor tarafından engellendi",

@@ -6,7 +6,7 @@
     "category-plugins": "Eklentiler",
     "category-engines": "Motor kısayolları",
     "engine-name": "Yalnızca {engine}",
-    "engine-description": "Yalnızca {engine} üzerinde ara",
+    "engine-description": "Yalnızca {engine} üzerinde arar",
     "title": "Kullanılabilir Komutlar",
     "search-placeholder": "Komutlarda ara...",
     "aliases": "Takma adlar: {aliases}",
