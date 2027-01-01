@@ -1,4 +1,4 @@
-import { foldCase } from "./fold-case";
+import { foldCase } from "../../../utils/search/fold-case";
 
 export const matchesWords = (
   fields: (string | undefined)[],

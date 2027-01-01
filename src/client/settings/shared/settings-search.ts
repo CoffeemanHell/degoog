@@ -1,4 +1,4 @@
-import { foldCase } from "./filter/fold-case";
+import { foldCase } from "../../utils/search/fold-case";
 
 const t = window.scopedT("core");
 

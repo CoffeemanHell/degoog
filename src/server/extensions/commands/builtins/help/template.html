@@ -10,7 +10,7 @@
   </div>
   <script>
     (function(){
-      var fold=function(s){return s.replace(/[\u0130I\u0131]/g,'i').toLowerCase()};
+      var fold=(s)=>s.replace(/[\u0130I\u0131]/g,'i').toLowerCase();
       var tabs=document.querySelectorAll('.help-tab');
       var panels=document.querySelectorAll('.help-panel');
       tabs.forEach(function(t){

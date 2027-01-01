@@ -5,7 +5,7 @@ const TEMPLATE = new URL(
   import.meta.url,
 );
 
-const filterRows = async (rows: string[], typed: string): Promise<string[]> => {
+const _filterRows = async (rows: string[], typed: string): Promise<string[]> => {
   const html = await Bun.file(TEMPLATE).text();
   const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1] ?? "";
   const elements = rows.map((helpSearch) => ({
@@ -42,6 +42,6 @@ describe("help search box", () => {
     ["!", []],
     ["", [SPEEDTEST, IP]],
   ])("typing %p keeps the right commands", async (typed, expected) => {
-    expect(await filterRows([SPEEDTEST, IP], typed)).toEqual(expected);
+    expect(await _filterRows([SPEEDTEST, IP], typed)).toEqual(expected);
   });
 });
