@@ -95,7 +95,7 @@
     "server": {
       "config": {
         "heading": "Hazır ayarlar ve yedekleme",
-        "desc": "Yaygın bir kurulumu uygulayın veya bu degoog örneğini başka bir yere taşıyın."
+        "desc": "Yaygın bir kurulumu uygulayın veya bu sunucuyu başka bir yere taşıyın."
       },
       "backup": {
         "desc": "Tüm sunucu ayarları, ziyaretçi varsayılanları, takma adlar, kısayollar, depolar ve Mağaza uzantıları. Bu dosyayı bir parola gibi koruyun.",
@@ -200,7 +200,7 @@
         }
       },
       "valkey-unreachable-title": "Valkey'e ulaşılamıyor",
-      "valkey-unreachable-body": "Degoog, DEGOOG_VALKEY_URL içindeki Valkey sunucusuna ulaşamıyor. Bağlantı açılıştan sonra koptuysa Degoog denemeyi sürdürür ve yeniden bağlanana kadar diğer degoog örneklerinde yapılan değişiklikler buraya ulaşmaz. Valkey'e hiç ulaşılamadıysa ayar ve önbellek değişiklikleri bunun yerine veri klasörü üzerinden eşitlenir. Tek bir örnek bu şekilde sorunsuz çalışır. Ortak bir veri klasörü olmayan birden fazla örnek ise zamanla birbirinden farklılaşır. URL'yi ve Valkey'in aynı Docker ağında olduğunu denetleyin. Degoog başladığında Valkey kapalıysa Valkey geri geldikten sonra Degoog'u bir kez yeniden başlatın.",
+      "valkey-unreachable-body": "Degoog, DEGOOG_VALKEY_URL içindeki Valkey sunucusuna ulaşamıyor. Bağlantı açılıştan sonra koptuysa Degoog denemeyi sürdürür ve yeniden bağlanana kadar diğer Degoog sunucularında yapılan değişiklikler buraya ulaşmaz. Valkey'e hiç ulaşılamadıysa ayar ve önbellek değişiklikleri bunun yerine veri klasörü üzerinden eşitlenir. Tek bir Degoog sunucusu bu şekilde sorunsuz çalışır. Ortak bir veri klasörü olmayan birden fazla Degoog sunucusu ise zamanla birbirinden farklılaşır. URL'yi ve Valkey'in aynı Docker ağında olduğunu denetleyin. Degoog başladığında Valkey kapalıysa Valkey geri geldikten sonra Degoog'u bir kez yeniden başlatın.",
       "restart-heading": "Sunucuyu yeniden başlat",
       "restart-desc": "Degoog sürecini yeniden başlatır.",
       "restart-button": "Sunucuyu yeniden başlat",
@@ -671,7 +671,7 @@
       "uncompress-btn": "Sıkıştırmayı aç",
       "compress-progress": "Arka planda sıkıştırılıyor, %{percent} tamamlandı. Bu sırada kullanıcılarınız normal arama işlevlerini kullanmaya devam edebilir",
       "uncompress-progress": "Arka planda sıkıştırma açılıyor, %{percent} tamamlandı. Bu sırada kullanıcılarınız normal arama işlevlerini kullanmaya devam edebilir",
-      "compress-kept-by-others": "Bu veritabanını kullanan başka bir degoog örneğinde sıkıştırma açık, bu yüzden dizin sıkıştırılmış kalıyor. Sıkıştırmayı açmak için orada da kapatın.",
+      "compress-kept-by-others": "Bu veritabanını kullanan başka bir Degoog sunucusunda sıkıştırma açık, bu yüzden dizin sıkıştırılmış kalıyor. Sıkıştırmayı açmak için orada da kapatın.",
       "manage-btn": "Dizini yönet",
       "manage-title": "Dizindeki sonuçları yönet",
       "manage-search-placeholder": "Dizindeki sonuçlarda ara...",
