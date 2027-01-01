@@ -79,7 +79,7 @@
     },
     "install": {
       "heading": "Uygulamayı yükle",
-      "desc": "Degoog'u ana ekranınıza ekleyin. HTTPS ve bunu destekleyen bir tarayıcı gerekir.",
+      "desc": "Degoog'u ana ekranınıza ekleyin. HTTPS ve uyumlu bir tarayıcı gerekir.",
       "prompt-button": "Yükleme istemini göster"
     },
     "update-check": {
@@ -162,7 +162,7 @@
         },
         "warnings": {
           "local-only": "Yalnızca güvenilen yerel ağlar içindir. Bu hâliyle internete açmayın.",
-          "private-team": "Bunu kimlik doğrulama, VPN veya ters proxy arkasına koyun. Yönetim ve ayar sayfalarını açıkta bırakmayın.",
+          "private-team": "Sunucuyu kimlik doğrulama, VPN veya ters proxy arkasına koyun. Yönetim ve ayar sayfalarını açıkta bırakmayın.",
           "public-password": "Ortam değişkenlerinde DEGOOG_SETTINGS_PASSWORDS değerini ayarlayın. Arayüz bunu sizin yerinize yapamaz.",
           "public-https": "Sunucu internete açıksa HTTPS ve gerçekten yapılandırdığınız bir ters proxy kullanın.",
           "public-monitor": "Sunucuyu kötüye kullanıma karşı izleyin. Yönetim ve ayar sayfalarını dışarıdan erişilemez tutun.",
@@ -175,12 +175,12 @@
           "streamingEnabled": "Sonuç akışı",
           "streamingAutoRetry": "Akışta otomatik yeniden deneme",
           "streamingMaxRetries": "Akışta en fazla yeniden deneme",
-          "rateLimitEnabled": "Arama istek sınırı",
+          "rateLimitEnabled": "Aramada istek sınırı",
           "rateLimitBurstWindow": "Aramada kısa süreli pencere",
           "rateLimitBurstMax": "Aramada kısa süreli üst sınır",
           "rateLimitLongWindow": "Aramada uzun süreli pencere",
           "rateLimitLongMax": "Aramada uzun süreli üst sınır",
-          "rateLimitSuggestEnabled": "Otomatik tamamlama istek sınırı",
+          "rateLimitSuggestEnabled": "Otomatik tamamlamada istek sınırı",
           "rateLimitSuggestBurstWindow": "Otomatik tamamlamada kısa süreli pencere",
           "rateLimitSuggestBurstMax": "Otomatik tamamlamada kısa süreli üst sınır",
           "rateLimitSuggestLongWindow": "Otomatik tamamlamada uzun süreli pencere",
@@ -211,7 +211,7 @@
       "cache-clear": "Arama önbelleğini temizle",
       "cache-clear-search": "Aramayı temizle",
       "cache-clear-autocomplete": "Otomatik tamamlamayı temizle",
-      "cache-clear-extensions": "Uzantıları temizle",
+      "cache-clear-extensions": "Uzantı önbelleğini temizle",
       "cache-clear-all": "Tümünü temizle",
       "cache-cleared": "Temizlendi",
       "cache-failed": "Başarısız",
@@ -240,7 +240,7 @@
       "streaming-panels-max-wait-label": "Sonuç panelleri için en uzun bekleme",
       "streaming-panels-max-wait-desc": "Arama sonuçlarına ihtiyaç duyan paneller, bazı motorlar hâlâ çalışıyor olsa bile bu süre dolunca o ana kadar gelen sonuçlarla başlar. 0, tüm motorları bekler.",
       "result-compression-label": "Sonuçları sıkıştır",
-      "result-compression-desc": "Arama başına çok daha az veri gönderir. Seçiminizi okuyamayan tarayıcılara okuyabilecekleri bir biçim gönderilir.",
+      "result-compression-desc": "Arama başına çok daha az veri gönderir. Seçtiğiniz biçimi açamayan tarayıcılara açabilecekleri bir biçim gönderilir.",
       "result-compression-brotli": "Brotli",
       "result-compression-zstd": "Zstandard",
       "result-compression-gzip": "Gzip",
@@ -251,7 +251,7 @@
       "proxy-heading": "Proxy'ler",
       "proxy-desc": "Sunucu taraflı aramaları, listeyi sırayla kullanarak proxy'ler üzerinden gönderir.",
       "proxy-enable": "Aramada proxy kullan",
-      "proxy-store-enable": "Mağazada proxy kullan",
+      "proxy-store-enable": "Mağaza'da proxy kullan",
       "proxy-store-desc": "Mağaza uzantılarını, SearXNG ve 4get motorlarını da bu proxy'ler üzerinden kurar ve günceller. Kapalıyken bu indirmeler doğrudan yapılır.",
       "proxy-urls-label": "Proxy URL'leri",
       "proxy-url-aria": "Proxy {n}",
@@ -268,7 +268,7 @@
       "proxy-status-leak": "Çıkış IP'si {ip}, sunucunun kendi IP adresi. Bu proxy onu gizlemiyor",
       "proxy-status-fail": "Ulaşılamıyor",
       "proxy-cooldown-minutes-label": "Bekleme süresi",
-      "proxy-cooldown-minutes-desc": "Bir site bir proxy'yi engellediğinde o proxy, o site için bu süre boyunca atlanır. 0 yalnızca oturumlarını kapatır. IP adresini kendisi değiştiren tek bir proxy için 0 kullanın.",
+      "proxy-cooldown-minutes-desc": "Bir site bir proxy'yi engellediğinde o proxy, o site için bu süre boyunca atlanır. 0 yalnızca proxy'nin oturumunu kapatır. IP adresini kendisi değiştiren tek bir proxy için 0 kullanın.",
       "proxy-cooldown-triggers-label": "Bekleme süresini başlatan durumlar",
       "proxy-cooldown-triggers-desc": "Her satıra bir tane: rate_limited, captcha, blocked, interstitial, timeout, network, parse_error, connect. Boş bırakılırsa bekleme süreleri kapanır.",
       "proxy-host-groups-label": "Bekleme süresini paylaşan alan adları",
@@ -334,7 +334,7 @@
       "redirect-kind-regex-tip": "Ana makine adıyla karşılaştırılan düzenli ifade",
       "redirect-add-empty": "+ Kural ekle",
       "redirect-empty": "Henüz kural yok. Yukarıdaki oluşturucuyu kullanın veya elle bir kural ekleyin.",
-      "redirect-legacy-note": "{count} kural eski \"a -> b\" biçiminde saklanmış. Bunlar çalışmaya devam eder ve burada eşleşme ve yerine geçecek değer olarak gösterilir. Yeni biçimde saklamak için kaydedin.",
+      "redirect-legacy-note": "{count} kural eski \"a -> b\" biçiminde saklanmış. Eski biçim çalışmaya devam eder, burada eşleşme solda, hedef sağda gösterilir. Yeni biçimde saklamak için kaydedin.",
       "redirect-unreadable-note": "Bu satırlar okunamadı ve kaydettiğinizde silinecek:",
       "redirect-fix-before-save": "Kaydetmeden önce vurgulanan kuralları düzeltin.",
       "redirect-test-label": "Bir bağlantıyı tüm kurallarla sına",
@@ -375,7 +375,7 @@
       "honeypot-css-check-enable": "Tarayıcı doğrulaması",
       "honeypot-ban-duration-label": "Yasak süresi",
       "honeypot-ban-duration-desc": "0, kalıcı olarak yasaklar.",
-      "honeypot-blocklist-label": "Engellenen IP'ler",
+      "honeypot-blocklist-label": "Yasaklanan IP'ler",
       "honeypot-ban-add": "IP'yi yasakla",
       "honeypot-ban-since": "yasaklanma:",
       "honeypot-ban-expires": "bitiş:",
@@ -386,7 +386,7 @@
       "nojs-css-check-enable": "CSS bot denetimini uygula",
       "nojs-css-check-desc": "lynx ve w3m gibi metin tarayıcıları yasaklanır. Kötüye kullanım görmedikçe kapalı bırakın.",
       "honeypot-unban": "Yasağı kaldır",
-      "honeypot-blocklist-empty": "Şu anda engellenen IP yok.",
+      "honeypot-blocklist-empty": "Şu anda yasaklı IP yok.",
       "indexer-heading": "Degoog Dizinleyici",
       "indexer-desc": "İnsanların gördüğü sonuçları kaydeder, sonra bunları bir Degoog motoru olarak sunar.",
       "indexer-enable": "Dizinleyiciyi etkinleştir",
@@ -430,7 +430,7 @@
       "streaming-types-filter": "Türleri filtrele",
       "domain-block-list-desc": "Her satıra bir tane. Ana makine adında regex kullanmak için satırı /eğik çizgiler/ arasına alın. uBlock Origin listeleri olduğu gibi yapıştırılabilir.",
       "domain-block-regex-example": "Örnek",
-      "domain-score-list-desc": "Yüksek puan üst sıralara çıkarır, negatif puan alt sıralara indirir.",
+      "domain-score-list-desc": "Yüksek puanlılar üst sıralara çıkar, negatif puanlılar alt sıralara iner.",
       "entry-count": "{count} girdi",
       "proxy-count": "{count} proxy",
       "privacy-heading": "Gizlilik",
@@ -450,7 +450,7 @@
       "honeypot-enable-desc": "Yalnızca tarama botlarının izlediği gizli bağlantılar. Bunlardan birini izleyen IP yasaklanır.",
       "honeypot-css-check-desc": "Her sayfa imzalı bir CSS belirteci yükler, bunu hiç almayan istemciler denetimden geçemez.",
       "honeypot-ban-count": "{count} yasaklı",
-      "honeypot-ban-placeholder": "IP bulun veya yasaklayın"
+      "honeypot-ban-placeholder": "IP bul veya yasakla"
     },
     "proxy-test": {
       "not-enabled": "Proxy etkin değil. Sınamadan önce etkinleştirip kaydedin.",
@@ -517,7 +517,7 @@
       "reset-defaults": "Sunucu varsayılanlarına sıfırla",
       "reset-confirm": "Bu işlem, bu tarayıcıdaki motor seçimlerinizin yerine sunucu varsayılanlarını koyar. Devam edilsin mi?",
       "tabs-heading": "Arama sekmeleri",
-      "tabs-desc": "Hangi motorların açık başlayacağı ve sonuç sekmelerinin sırası.",
+      "tabs-desc": "Hangi motorların açık geleceği ve sonuç sekmelerinin sırası.",
       "order-tabs": "Sekmeleri sırala",
       "drag-to-reorder": "Sıralamak için sürükleyin",
       "exposure-exposed": "Tarayıcı, dış hizmetlere doğrudan bağlanabilir",
@@ -557,12 +557,12 @@
       "compat-empty": "Bu aramayla eşleşen {layer} motoru yok.",
       "compat-types-label": "ek türler",
       "compat-types-hint": "Bu motorun yanıtladığı diğer arama türleri.",
-      "compat-missing": "Bu ana makinede eksik",
+      "compat-missing": "Bu sunucuda eksik",
       "compat-shared-label": "birlikte kurulur",
       "compat-shared-hint": "Yanında kurulan ortak {layer} dosyaları",
       "compat-deps-title": "Bağımlılık dosyaları gerekiyor",
       "compat-deps-body": "{engine}, diğer {layer} motorlarının kodunu kullanıyor. Bu yüzden Degoog şunları da indirecek: \"{deps}\". Bu dosyalar ortak kod olarak kalır ve hiçbir zaman ayrı birer motor olarak görünmez. Yine de kurulsun mu?",
-      "compat-runtime-label": "ana makinede gerekir",
+      "compat-runtime-label": "sunucuda gerekir",
       "compat-runtime-hint": "Bu motor için sunucuda kurulu olması gerekenler",
       "compat-runtime-title": "Bu sunucuda eksik",
       "compat-runtime-body": "{engine} için bu sunucuda bulunmayan bir şey gerekiyor: \"{packages}\". Bunu kurup Degoog'u yeniden başlatın, yoksa motor yüklenemez. Yine de kurulsun mu?",
@@ -579,7 +579,7 @@
       "compat-notes-hint": "Kurmadan önce bunu okuyun.",
       "compat-note-needs-api-key": "API anahtarı gerekir",
       "compat-note-custom": "elle eklendi, sınanmış listeden değil",
-      "compat-note-wants-impersonation": "tarayıcı TLS parmak izi ister",
+      "compat-note-wants-impersonation": "tarayıcı TLS parmak izi gerekir",
       "compat-note-native": "Kurulduktan sonra diğer motorlar gibi davranırlar. Puan, güvenli arama, bang'ler, proxy'ler ve aktarımların tümü geçerlidir.",
       "compat-note-upstream": "Motoru Degoog değil, kaynak proje yazdı. Veri aldığı site değişirse bozulabilir.",
       "compat-note-updates": "Dosyalar gerektiğinde indirilir. Güncelleme, en güncel kodu kaynak projeden alır.",
@@ -616,13 +616,13 @@
       "domain-allowlist": "İzin verilen alan adları",
       "domain-allowlist-desc": "Her satıra bir alan adı. Boş değilse yalnızca bu alan adları dizine eklenir.",
       "domain-blocklist": "Engellenen alan adları",
-      "domain-blocklist-desc": "Her satıra bir alan adı. Hiçbir zaman dizine eklenmez.",
+      "domain-blocklist-desc": "Her satıra bir alan adı. Bunlar dizine hiç eklenmez.",
       "word-blocklist": "Engellenen sözcükler",
       "word-blocklist-desc": "Her satıra bir sözcük. Başlığında, özetinde veya URL'sinde bu sözcük geçen sonuçlar hiçbir zaman dizine eklenmez.",
       "oversized": "<gösterilemeyecek kadar büyük> {lines} girdi ({size}). Bu listeyi doğrudan data/indexer/indexer-config.json dosyasında düzenleyin.",
       "storage-heading": "Depolama ve sınırlar",
       "max-per-search": "Arama başına kaydedilen sonuç",
-      "max-per-search-desc": "Her aramanın yalnızca en üstteki sonuçları. 0, sınır yok demektir.",
+      "max-per-search-desc": "Her aramanın yalnızca en üstteki sonuçları. 0, sınırsız demektir.",
       "max-urls": "En fazla benzersiz sayfa",
       "max-urls-desc": "0, sınırsız demektir.",
       "max-hits": "En fazla kayıtlı sonuç",
@@ -632,13 +632,13 @@
       "prune-enabled": "Sınırlar aşılınca eskileri sil",
       "prune-enabled-desc": "Sayfa veya sonuç sınırına ulaşıldığında en eski satırları siler.",
       "fuzzy-enabled": "Yaklaşık eşleşme",
-      "fuzzy-enabled-desc": "Geçmiş aramalara yakın sorgular da sayfaları geri getirebilir.",
+      "fuzzy-enabled-desc": "Geçmiş aramalara yakın sorgular da dizindeki sayfaları bulabilir.",
       "query-limit": "Arama başına gösterilen sonuç",
       "query-limit-desc": "Dizinin bir aramaya en fazla kaç sonuç ekleyebileceği.",
       "search-workers": "En fazla eşzamanlı dizin araması",
       "search-workers-desc": "Aynı anda kaç dizin aramasının çalışabileceği. En fazla, işlemci çekirdeği sayınızın bir eksiği kadar olabilir.",
       "ranking-window": "Sıralama belleği",
-      "ranking-window-desc": "Sıralamada dikkate alınan son görülmeler. Düşük değer daha hızlı uyum sağlar, yüksek değer daha kararlı kalır.",
+      "ranking-window-desc": "Sıralamaya katılan son görülme sayısı. Düşük değer daha hızlı uyum sağlar, yüksek değer daha kararlı kalır.",
       "favicon-store-heading": "Kayıtlı site simgeleri",
       "favicon-store-desc": "Yinelenen aramaların sağlayıcıya gitmemesi için dizinde tutulan simgeler. Site simgeleri sekmesinden kapatabilirsiniz.",
       "favicon-store-max-age-days": "Site simgeleri için en uzun saklama süresi",
@@ -666,7 +666,7 @@
       "import-progress": "İçe aktarılıyor...",
       "import-processing": "İçe aktarılıyor. Büyük dosyalar biraz sürer.",
       "import-close": "Kapat",
-      "import-done": "Tamamlandı. {urls} URL ve {hits} bağlantı şu tür olarak içe aktarıldı: {type}.",
+      "import-done": "Tamamlandı. {urls} sayfa ve {hits} sonuç şu tür olarak içe aktarıldı: {type}.",
       "compress-btn": "Sıkıştır",
       "uncompress-btn": "Sıkıştırmayı kaldır",
       "compress-progress": "Arka planda sıkıştırılıyor, %{percent} tamamlandı. Bu sırada kullanıcılarınız normal arama işlevlerini kullanmaya devam edebilir",
@@ -695,7 +695,7 @@
       "clear-failed": "Dizin temizlenemedi",
       "disabled": "Dizinleyici kapalı. Sunucu ayarlarından etkinleştirin.",
       "filters-desc": "Dizine hangi sonuçların alınacağını seçin.",
-      "storage-desc": "Dizinin ne kadar veri tutacağı ve her aramaya ne kadar sonuç ekleyeceği.",
+      "storage-desc": "Dizinin ne kadar veri tutacağı ve her aramaya kaç sonuç ekleyeceği.",
       "ranking-window-unit": "görülme"
     },
     "store": {
@@ -760,7 +760,7 @@
       "extensions-many": "{count} uzantı",
       "sub-matching": "“{q}” ile eşleşiyor",
       "sub-of-type": "{type} türünde",
-      "sub-from": "depo:",
+      "sub-from": "şuradan:",
       "sub-installed": "kurulu",
       "sub-available": "kurulu değil",
       "sub-updates": "güncellemesi var",
@@ -812,7 +812,7 @@
       "show-less-named": "Daha az göster: {name}",
       "not-in-repo": "Hiçbir depoda yok",
       "needs-newer": "degoog {min} veya daha yeni bir sürüm gerekir. Sizdeki sürüm {current}, bu yüzden bazı bölümler çalışmayabilir.",
-      "untracked-note": "{kind} klasöründe bulundu. Mağaza bunu güncelleyemez.",
+      "untracked-note": "Şurada bulundu: {kind} klasörü. Mağaza güncelleyemez.",
       "orphaned-note": "Deposu artık bunu listelemiyor, bu yüzden güncellenemez.",
       "install": "Kur",
       "update": "Güncelle",
@@ -870,8 +870,8 @@
       "failed-remove-repo": "Depo kaldırılamadı",
       "still-failing": "Hâlâ başarısız. URL'yi denetleyin veya depoyu kaldırın.",
       "up-to-date": "Güncel.",
-      "up-to-date-updates-one": "Güncel. 1 yeni güncelleme var.",
-      "up-to-date-updates-many": "Güncel. {count} yeni güncelleme var.",
+      "up-to-date-updates-one": "Yenilendi. 1 yeni güncelleme var.",
+      "up-to-date-updates-many": "Yenilendi. {count} yeni güncelleme var.",
       "cant-remove-one": "Henüz kaldırılamaz. Önce bu depodan kurduğunuz 1 uzantıyı silin.",
       "cant-remove-many": "Henüz kaldırılamaz. Önce bu depodan kurduğunuz {count} uzantıyı silin.",
       "show-them": "Göster",
@@ -909,9 +909,9 @@
       "search-title": "Bu, arama çubuğunuz",
       "search-body": "Bir sorgu yazıp Enter'a basın. Motorları kurduktan sonra sonuçlar buradan gelir.",
       "goto-settings-title": "Ayarları açın",
-      "goto-settings-body": "Ayarlara bu simgeden ulaşırsınız. İleri düğmesi, motor kurabilmeniz için sizi mağazaya götürür.",
+      "goto-settings-body": "Ayarlara bu simgeden ulaşırsınız. İleri düğmesi, motor kurabilmeniz için sizi Mağaza'ya götürür.",
       "store-repos-title": "1. Bir depo ekleyin",
-      "store-repos-body": "Depo; motorlar, otomatik tamamlama, temalar, eklentiler ve aktarımlarla dolu bir git URL'sidir. Buraya bir tane ekleyin, uzantıları Göz at bölümünde görünsün. Başka bir depo bulduğunuzda yine gelin.",
+      "store-repos-body": "Depo; motorlar, otomatik tamamlama, temalar, eklentiler ve aktarımlarla dolu bir git URL'sidir. Buraya bir tane ekleyin, uzantıları Göz at bölümünde görünsün. Başka bir depo bulduğunuzda buraya dönün.",
       "store-repos-link": "Topluluk uzantıları listesine göz at",
       "store-engines-title": "2. İlk motorlarınızı kurun",
       "store-engines-body": "Degoog'da hazır kurulu motor bulunmaz. En az bir tane kurana kadar aramalar sonuç vermez. Aşağıdaki katalog yalnızca motorları gösteriyor. İstediklerinizi seçin.",
@@ -1072,13 +1072,13 @@
     "kind-default-src": "İstek",
     "from": "isteyen: {source}",
     "from-page": "isteyen: sayfanın kendisi",
-    "outro": "Bunu bir uzantı eklediyse uzantıyı devre dışı bırakın veya geliştiricisiyle iletişime geçin. degoog'un kendisinden geliyorsa lütfen bildirin.",
+    "outro": "İstek bir uzantıdan geliyorsa uzantıyı devre dışı bırakın veya geliştiricisiyle iletişime geçin. degoog'un kendisinden geliyorsa lütfen bildirin.",
     "report": "Bildir",
     "close": "Anladım",
-    "console-reported": "[degoog] {url} ({kind}) doğrudan {host} üzerinden yüklendi; bu, IP adresinizi o ana makineye gösterir. Bunu bir uzantı eklediyse uzantıyı devre dışı bırakın veya geliştiricisiyle iletişime geçin. degoog'un kendisinden geliyorsa lütfen şuradan bildirin: {reportUrl}.",
-    "console-blocked": "[degoog] IP adresinizi görmemesi için {host} üzerindeki {url} ({kind}) engellendi.",
+    "console-reported": "[degoog] {url} ({kind}) doğrudan {host} üzerinden yüklendi; bu, IP adresinizi o ana makineye gösterir. İstek bir uzantıdan geliyorsa uzantıyı devre dışı bırakın veya geliştiricisiyle iletişime geçin. degoog'un kendisinden geliyorsa lütfen şuradan bildirin: {reportUrl}.",
+    "console-blocked": "[degoog] {host} IP adresinizi görmesin diye {url} ({kind}) engellendi.",
     "continue": "Yine de devam et",
-    "continue-hint": "“Yine de devam et” düğmesi, bu tarayıcı oturumunun geri kalanında bunlara izin verir ve sayfayı yeniden yükler.",
+    "continue-hint": "“Yine de devam et” düğmesi, bu tarayıcı oturumunun geri kalanında bu isteklere izin verir ve sayfayı yeniden yükler.",
     "kind-webrtc": "Eşler arası bağlantı (WebRTC)",
     "webrtc-no-servers": "IP adresinizi açığa çıkarabilecek doğrudan bir bağlantı"
   },
@@ -1291,7 +1291,7 @@
         "summary": "Sonuç sayfasında gösterilen sekmeleri listele"
       },
       "get-server-settings": {
-        "summary": "Kurulum sihirbazının gösterilip gösterilmeyeceği"
+        "summary": "Kurulum turunun gösterilip gösterilmeyeceği"
       },
       "get-settings-api-key": {
         "summary": "API anahtarını ve nelere erişim verdiğini oku"
@@ -1405,7 +1405,7 @@
         "summary": "Kim bu?"
       },
       "patch-server-settings": {
-        "summary": "Kurulum sihirbazını aç veya kapat"
+        "summary": "Kurulum turunu aç veya kapat"
       },
       "post-cache-clear": {
         "summary": "Bir önbellek kapsamını temizle"
@@ -1474,7 +1474,7 @@
         "summary": "JSON gövdesiyle tek bir motoru yeniden dene"
       },
       "post-search-stream": {
-        "summary": "JSON gövdesiyle akış hâlinde arama"
+        "summary": "JSON gövdesiyle akış hâlinde ara"
       },
       "post-settings-api-key-regenerate": {
         "summary": "Yeni bir API anahtarı oluştur"
@@ -1540,7 +1540,7 @@
         "summary": "Bir topluluk mağaza deposu ekle"
       },
       "post-store-repos-beta": {
-        "summary": "Bir deponun beta dalını izle veya bırak"
+        "summary": "Bir deponun beta dalını aç veya kapat"
       },
       "post-store-repos-refresh": {
         "summary": "Bir depoyu veya tümünü yenile"
@@ -1575,8 +1575,8 @@
       "command": "Bang dâhil komutun tamamı",
       "compat-code": "Uyumluluk katmanı listesindeki motor kodu",
       "compat-layer": "Uyumluluk katmanı",
-      "compat-source": "Motorun kaynak kodu veya URL'si",
-      "confirm": "true olmalıdır, güvenlik önlemidir",
+      "compat-source": "Motorun adı veya .py bağlantısı",
+      "confirm": "Güvenlik önlemi olarak true olmalıdır",
       "date-from": "Özel tarih aralığının başlangıcı",
       "date-to": "Özel tarih aralığının bitişi",
       "default-engines": "Her motor kimliği için etkinlik durumu veya arama türlerine göre etkinlik durumları",
@@ -1586,7 +1586,7 @@
       "domain-target": "replace işlemi için alan adının nereye gönderileceği",
       "engine-name": "Motor adı veya kimliği",
       "engine-toggle": "false olarak ayarlanan her motor kimliği, bu istek için o motoru kapatır",
-      "engines": "Kullanılacak motor kimlikleri, sunucu varsayılanları için boş bırakın",
+      "engines": "Kullanılacak motor kimlikleri, sunucu varsayılanları için göndermeyin",
       "extension-id": "Klasör ve çeşitten oluşan standart uzantı kimliği",
       "extension-settings": "Uzantı şemasında tanımlandığı şekliyle ayar anahtarları ve değerleri",
       "extension-type": "Yalnızca bu çeşit uzantıları döndür",
@@ -1637,7 +1637,7 @@
       "settings-map": "Sunucu ayarı anahtarları ve değerleri",
       "shortcut-bindings": "Kısayol kimliği ve tuş ataması eşlemesi",
       "shortcut-id": "Özel kısayol kimliği",
-      "shortcut-module": "Kısayol modülü dosyası, kimlik ve .js",
+      "shortcut-module": "Kısayol modülünün dosya adı: kimlik + .js",
       "shortcut-name": "Kısayolun adı",
       "shortcut-source": "JavaScript modülünün kaynağı",
       "slots-accept": "JSON veya panel akışı iste",
@@ -1652,7 +1652,7 @@
       "transport-settings": "Sınamada kullanılacak, kaydedilmemiş aktarım ayarları",
       "upload-file": "Dosya",
       "version": "Bu sunucunun çalıştırdığı Degoog sürümü",
-      "wizard": "Kurulum sihirbazını göster"
+      "wizard": "Kurulum turunu göster"
     }
   }
 }

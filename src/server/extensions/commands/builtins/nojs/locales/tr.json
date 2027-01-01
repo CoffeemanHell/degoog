@@ -1,7 +1,7 @@
 {
   "nojs": {
-    "name": "JS'siz sayfa",
-    "title": "JS'siz sayfa",
+    "name": "JS'siz Sayfa",
+    "title": "JS'siz Sayfa",
     "description": "JavaScript içermeyen sayfayı açar, sorgu eklerseniz orada arar",
     "disabled": "JS'siz sayfa bu sunucuda kapalı.",
     "redirecting": "JS'siz sayfaya yönlendiriliyorsunuz...",

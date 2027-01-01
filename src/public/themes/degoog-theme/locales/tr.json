@@ -58,7 +58,7 @@
       "color": "Renk",
       "type": "Tür",
       "layout": "Düzen",
-      "nsfw": "Güvenli mod",
+      "nsfw": "Güvenli arama",
       "transparent": "Saydam",
       "small": "Küçük",
       "medium": "Orta",
@@ -95,7 +95,7 @@
     "no-engines-store": "Mağaza'ya gidin",
     "sidebar": {
       "engine-origin": "Sağlayan: {source}",
-      "engine-performance": "Motor Performansı",
+      "engine-performance": "Motor performansı",
       "people-also-search": "Bunlar da arandı",
       "info": "Bilgi",
       "results": "{count} sonuç",
